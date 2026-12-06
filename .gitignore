@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Terraform and local state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Backups
+*.backup
+*.bak
+*.old
+
+# Grafana and application data
+grafana/data/
+loki/data/
+prometheus/data/
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
